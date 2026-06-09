@@ -64,6 +64,9 @@ color-clock/
 ├── README.md
 └── vite.config.js
 ```
+## Screenshot
+
+![Color Clock Screenshot](./screenshot.jpg)
 
 ## Author
 
